@@ -1,4 +1,4 @@
-# 📊 Executive Sales & Customer Insights Dashboard
+# 📊 Superstore Sales Analysis
 
 An interactive **Power BI Sales Analytics Dashboard** built using the **Superstore dataset** to analyze sales performance, products, customers, profitability, and business growth.
 
